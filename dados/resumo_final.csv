@@ -1,0 +1,4 @@
+algoritmo,execucoes,media,desvio,min,max,ic_inf,ic_sup,erro_rel_pct
+QuickSortRecursivo,30,9.8029,0.9366,8.3159,11.3499,9.4531,10.1526,3.5677
+QuickSortIterativo,30,8.8034,0.7208,7.3478,9.9695,8.5343,9.0726,3.0574
+MergeSort,30,13.2417,1.3420,11.2361,15.7616,12.7406,13.7428,3.7843
